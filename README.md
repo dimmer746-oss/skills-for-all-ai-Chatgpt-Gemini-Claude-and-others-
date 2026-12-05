@@ -1,0 +1,1 @@
+# skills-for-all-ai-Chatgpt-Gemini-Claude-and-others-
